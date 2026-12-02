@@ -1,0 +1,121 @@
+[
+  {
+    "id": "durian_doc01",
+    "group": "guide",
+    "page_ranges": [
+      [
+        1,
+        7
+      ],
+      [
+        11,
+        17
+      ]
+    ]
+  },
+  {
+    "id": "durian_doc02",
+    "group": "guide",
+    "page_ranges": [
+      [
+        1,
+        10
+      ]
+    ]
+  },
+  {
+    "id": "durian_doc03",
+    "group": "guide",
+    "page_ranges": [
+      [
+        1,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "durian_doc04",
+    "group": "handbook",
+    "page_ranges": [
+      [
+        36,
+        72
+      ]
+    ]
+  },
+  {
+    "id": "durian_doc05",
+    "group": "handbook",
+    "page_ranges": [
+      [
+        12,
+        53
+      ]
+    ]
+  },
+  {
+    "id": "durian_doc06",
+    "group": "handbook",
+    "page_ranges": [
+      [
+        8,
+        18
+      ],
+      [
+        32,
+        75
+      ]
+    ],
+    "excluded_blocks": [
+      94,
+      95
+    ],
+    "scope_note": "Bỏ hai khối trang 12 trình bày dẫn chứng ở cây ngoài phạm vi sầu riêng."
+  },
+  {
+    "id": "durian_doc08",
+    "group": "short_article"
+  },
+  {
+    "id": "durian_doc09",
+    "group": "short_article"
+  },
+  {
+    "id": "durian_doc10",
+    "group": "short_article"
+  },
+  {
+    "id": "durian_doc11",
+    "group": "short_article"
+  },
+  {
+    "id": "durian_doc12",
+    "group": "short_article"
+  },
+  {
+    "id": "durian_doc14",
+    "group": "research",
+    "page_ranges": [
+      [
+        1,
+        5
+      ]
+    ],
+    "starts_at": "NGHIÊN CỨU PHÒNG TRỪ TỔNG HỢP SÂU BỆNH HẠI"
+  },
+  {
+    "id": "durian_doc16",
+    "group": "research",
+    "page_ranges": [
+      [
+        1,
+        10
+      ]
+    ],
+    "stops_at": "TÀI LIỆU THAM KHẢO"
+  },
+  {
+    "id": "durian_doc18",
+    "group": "short_article"
+  }
+]

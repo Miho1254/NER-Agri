@@ -1,0 +1,641 @@
+{
+  "xoài Cát Hòa Lộc": [
+    {
+      "id": "mango_doc495",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Phụ lục Quyết định 870/QĐ-SNN Bình Định về thâm canh VietGAP, áp dụng cho Cát Hòa Lộc.",
+      "block_ranges": [
+        [
+          4,
+          136
+        ]
+      ],
+      "page_ranges": [
+        [
+          1,
+          7
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc493",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Hướng dẫn kỹ thuật trồng và bảo vệ xoài Cát Hòa Lộc ở Cần Giờ.",
+      "block_ranges": [
+        [
+          2,
+          56
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc472",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Tập huấn tưới và phân bón ở vùng trồng Cát Hòa Lộc Bình Định.",
+      "block_ranges": [
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc474",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Nghiên cứu chuỗi xoài có khảo sát hộ trồng giống Cát Hòa Lộc.",
+      "block_ranges": [
+        [
+          4,
+          17
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc520",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Kết quả mô hình trên Cát Hòa Lộc theo VietGAP, Báo Đồng Tháp.",
+      "block_ranges": [
+        [
+          2,
+          8
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc522",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Mô hình và quy trình cây ăn quả có xoài Cát Hòa Lộc, mục chuyên đề.",
+      "block_ranges": [
+        [
+          50,
+          55
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc496",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Kỹ thuật và mô hình xoài Cát Hòa Lộc ở Phù Cát.",
+      "block_ranges": [
+        [
+          11,
+          17
+        ],
+        [
+          27,
+          39
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc498",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Sách Kinh nghiệm làm vườn, câu hỏi kỹ thuật xoài Nam Bộ và bảo quản xoài Cát Hòa Lộc.",
+      "block_file": "blocks_ocr.jsonl",
+      "filter_pdf_tables": false,
+      "page_ranges": [
+        [
+          168,
+          177
+        ],
+        [
+          187,
+          189
+        ]
+      ],
+      "block_ranges": [
+        [
+          1384,
+          1447
+        ],
+        [
+          1516,
+          1517
+        ],
+        [
+          1523,
+          1528
+        ]
+      ],
+      "excluded_blocks": [
+        1393,
+        1405,
+        1423,
+        1437,
+        1523
+      ]
+    },
+    {
+      "id": "mango_doc510",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Mô-đun tiếng Việt của dự án ACIAR trên chuỗi xoài Nam Bộ có giống Cát Hòa Lộc.",
+      "page_ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc511",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Mô-đun tiếng Việt của dự án ACIAR trên chuỗi xoài Nam Bộ có giống Cát Hòa Lộc.",
+      "page_ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc512",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Mô-đun tiếng Việt của dự án ACIAR trên chuỗi xoài Nam Bộ có giống Cát Hòa Lộc.",
+      "page_ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc513",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Mô-đun tiếng Việt của dự án ACIAR trên chuỗi xoài Nam Bộ có giống Cát Hòa Lộc.",
+      "page_ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc515",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Mô-đun tiếng Việt của dự án ACIAR trên chuỗi xoài Nam Bộ có giống Cát Hòa Lộc.",
+      "page_ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc516",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Mô-đun tiếng Việt của dự án ACIAR trên chuỗi xoài Nam Bộ có giống Cát Hòa Lộc.",
+      "page_ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc536",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Giáo trình đào tạo nghề của Bộ NN&PTNT, phần sinh thái, thực vật học và mô tả giống Cát Hòa Lộc.",
+      "block_ranges": [
+        [
+          150,
+          199
+        ]
+      ],
+      "page_ranges": [
+        [
+          10,
+          15
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc540",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Tiêu chuẩn 10 TCN 487:2001 của Bộ NN&PTNT, quy trình áp dụng chung cho xoài ghép miền Nam, có Cát Hòa Lộc.",
+      "block_ranges": [
+        [
+          26,
+          134
+        ]
+      ],
+      "excluded_blocks": [
+        58,
+        85
+      ]
+    },
+    {
+      "id": "mango_doc542",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Kỹ thuật tưới xoài Cát Hòa Lộc trên đất cát, nghiên cứu của ASISOV.",
+      "block_ranges": [
+        [
+          3,
+          15
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc543",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Kết quả và hướng dẫn canh tác Cát Hòa Lộc của ASISOV tại Nam Trung Bộ.",
+      "block_ranges": [
+        [
+          5,
+          23
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc546",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Đài Tiếng nói Việt Nam ghi nhận tỷ lệ ra hoa và sản xuất xoài Cát Hòa Lộc tại Đồng Tháp.",
+      "block_ranges": [
+        [
+          6,
+          13
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc61",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Phần chưa dùng về phân loại, thu gom, bảo quản và điểm nghẽn chuỗi xoài ở Cam Lâm, có thí nghiệm Cát Hòa Lộc.",
+      "block_ranges": [
+        [
+          508,
+          510
+        ],
+        [
+          513,
+          516
+        ],
+        [
+          518,
+          524
+        ],
+        [
+          529,
+          533
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc91",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Những khuyến nghị về kỹ thuật trồng xoài Cát Hòa Lộc rút ra từ khảo sát tại Hòa Hưng.",
+      "join_wrapped_lines": true,
+      "max_wrap_gap_ratio": 0.85,
+      "block_ranges": [
+        [
+          2136,
+          2195
+        ]
+      ],
+      "page_ranges": [
+        [
+          81,
+          83
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc01",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Phần yêu cầu sinh thái và kỹ thuật chuyển tiếp cho giống xoài Cát Hòa Lộc, trang chưa sử dụng.",
+      "page_ranges": [
+        [
+          61,
+          62
+        ]
+      ]
+    },
+    {
+      "id": "pomelo_doc554",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Tài liệu sản phẩm tỉnh Khánh Hòa, đoạn trồng và bảo quản xoài có Cát Hòa Lộc.",
+      "join_wrapped_lines": true,
+      "block_ranges": [
+        [
+          437,
+          458
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc562",
+      "crop": "xoài Cát Hòa Lộc",
+      "scope_note": "Chương 8 Giáo trình Cây đa niên của ĐH Cần Thơ, giữ giống Cát Hòa Lộc và kỹ thuật, sâu bệnh và tồn trữ áp dụng chung.",
+      "page_ranges": [
+        [
+          168,
+          170
+        ],
+        [
+          175,
+          186
+        ],
+        [
+          188,
+          202
+        ]
+      ],
+      "excluded_blocks": [
+        1320,
+        1321,
+        1322,
+        1378
+      ]
+    }
+  ],
+  "bưởi da xanh": [
+    {
+      "id": "pomelo_doc456",
+      "crop": "bưởi da xanh",
+      "scope_note": "Kết quả thâm canh bưởi da xanh VietGAP tại Ninh Thuận.",
+      "block_ranges": [
+        [
+          2,
+          8
+        ]
+      ]
+    },
+    {
+      "id": "pomelo_doc457",
+      "crop": "bưởi da xanh",
+      "scope_note": "Mô hình sản xuất bưởi da xanh tại Thừa Thiên Huế.",
+      "block_ranges": [
+        [
+          3,
+          15
+        ]
+      ]
+    },
+    {
+      "id": "pomelo_doc458",
+      "crop": "bưởi da xanh",
+      "scope_note": "Bài khuyến nông về mô hình, tưới và tỉa quả bưởi da xanh ở Lục Ngạn.",
+      "block_ranges": [
+        [
+          215,
+          224
+        ]
+      ]
+    },
+    {
+      "id": "pomelo_doc482",
+      "crop": "bưởi da xanh",
+      "scope_note": "Chăm sóc bưởi da xanh sau thu hoạch, cán bộ Trung tâm Khuyến nông Bình Định.",
+      "block_ranges": [
+        [
+          20,
+          43
+        ]
+      ]
+    },
+    {
+      "id": "pomelo_doc485",
+      "crop": "bưởi da xanh",
+      "scope_note": "Mô hình bưởi da xanh Rô Men, kỹ thuật từ khuyến nông.",
+      "block_ranges": [
+        [
+          3,
+          9
+        ]
+      ]
+    },
+    {
+      "id": "pomelo_doc486",
+      "crop": "bưởi da xanh",
+      "scope_note": "Chuyên đề của khuyến nông Quảng Nam về giống và kỹ thuật trồng bưởi da xanh tại Hiệp Đức.",
+      "block_ranges": [
+        [
+          27,
+          70
+        ]
+      ]
+    },
+    {
+      "id": "pomelo_doc487",
+      "crop": "bưởi da xanh",
+      "scope_note": "Phần tiếp theo của hướng dẫn kỹ thuật bưởi da xanh tại Hiệp Đức, gồm tưới, phân bón và tỉa cành.",
+      "block_ranges": [
+        [
+          27,
+          104
+        ]
+      ]
+    },
+    {
+      "id": "pomelo_doc489",
+      "crop": "bưởi da xanh",
+      "scope_note": "Hướng dẫn kỹ thuật chung ở vườn bưởi, gồm canh tác và IPM.",
+      "block_ranges": [
+        [
+          27,
+          97
+        ]
+      ]
+    },
+    {
+      "id": "pomelo_doc491",
+      "crop": "bưởi da xanh",
+      "scope_note": "Đài Tiếng nói Việt Nam ghi nhận mô hình vườn bưởi da xanh tại Bắc Giang.",
+      "block_ranges": [
+        [
+          4,
+          14
+        ],
+        [
+          24,
+          26
+        ]
+      ]
+    },
+    {
+      "id": "pomelo_doc492",
+      "crop": "bưởi da xanh",
+      "scope_note": "Vùng trồng, kỹ thuật và liên kết bưởi da xanh, Thông tấn xã Việt Nam.",
+      "block_ranges": [
+        [
+          4,
+          11
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          20,
+          23
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          27,
+          28
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc498",
+      "crop": "bưởi da xanh",
+      "scope_note": "Sách Kinh nghiệm làm vườn, phần xử lý ra hoa và chăm sóc bưởi Nam Bộ có bưởi da xanh.",
+      "block_file": "blocks_ocr.jsonl",
+      "filter_pdf_tables": false,
+      "page_ranges": [
+        [
+          75,
+          81
+        ]
+      ],
+      "block_ranges": [
+        [
+          676,
+          689
+        ],
+        [
+          691,
+          722
+        ]
+      ],
+      "excluded_blocks": [
+        684,
+        723
+      ],
+      "text_replacements": {
+        "686": [
+          [
+            "đông loạt",
+            "đồng loạt"
+          ],
+          [
+            "rôi cho",
+            "rồi cho"
+          ]
+        ],
+        "698": [
+          [
+            "kích cỡ đông đều",
+            "kích cỡ đồng đều"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pomelo_doc524",
+      "crop": "bưởi da xanh",
+      "scope_note": "Chuyển giao kỹ thuật bưởi da xanh tại Khánh Hòa, Bộ KH&CN.",
+      "block_ranges": [
+        [
+          4,
+          23
+        ]
+      ],
+      "excluded_blocks": [
+        19
+      ]
+    },
+    {
+      "id": "pomelo_doc527",
+      "crop": "bưởi da xanh",
+      "scope_note": "Mô hình canh tác bưởi da xanh được Văn phòng UBND tỉnh Gia Lai ghi nhận.",
+      "block_ranges": [
+        [
+          4,
+          13
+        ]
+      ]
+    },
+    {
+      "id": "pomelo_doc535",
+      "crop": "bưởi da xanh",
+      "scope_note": "Giáo trình mô đun của Bộ NN&PTNT, bài 2 về trồng, chăm sóc và xử lý ra hoa cây bưởi áp dụng cho bưởi da xanh.",
+      "replace_legacy_horn": true,
+      "join_wrapped_lines": true,
+      "page_ranges": [
+        [
+          28,
+          46
+        ]
+      ]
+    },
+    {
+      "id": "pomelo_doc554",
+      "crop": "bưởi da xanh",
+      "scope_note": "Sản xuất, chăm sóc và tiêu thụ bưởi da xanh Khánh Vĩnh (Bộ Công Thương).",
+      "join_wrapped_lines": true,
+      "block_ranges": [
+        [
+          578,
+          614
+        ]
+      ],
+      "page_ranges": [
+        [
+          23,
+          24
+        ]
+      ]
+    },
+    {
+      "id": "pomelo_doc70",
+      "crop": "bưởi da xanh",
+      "scope_note": "Sổ tay SOP bưởi tươi xuất khẩu, bổ sung mô tả giống da xanh và yêu cầu vùng trồng, chất lượng.",
+      "block_ranges": [
+        [
+          94,
+          109
+        ],
+        [
+          135,
+          160
+        ],
+        [
+          170,
+          181
+        ]
+      ],
+      "page_ranges": [
+        [
+          12,
+          21
+        ]
+      ]
+    },
+    {
+      "id": "mango_doc562",
+      "crop": "bưởi da xanh",
+      "scope_note": "Chương 5 Giáo trình Cây đa niên của ĐH Cần Thơ, chọn giống bưởi da xanh, điều kiện canh tác và quản lý dịch hại chung có áp dụng cho cây bưởi.",
+      "page_ranges": [
+        [
+          54,
+          54
+        ],
+        [
+          56,
+          56
+        ],
+        [
+          59,
+          68
+        ],
+        [
+          70,
+          76
+        ],
+        [
+          79,
+          93
+        ]
+      ],
+      "excluded_blocks": [
+        425,
+        524,
+        525,
+        564
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "id": "mango_doc01",
+    "crop": "xoài Cát Hòa Lộc",
+    "title": "Sổ tay VietGAP tập 1: Cây xoài",
+    "publisher": "Nhà xuất bản Chính trị quốc gia Sự thật, Thư viện cơ sở",
+    "format": "pdf",
+    "url": "https://thuviencoso.vn/Data/So%20tay%20VietGAP%20-%20Cay%20xoai%20%28den%20trang%29.pdf",
+    "reference_url": "https://thuviencoso.vn/ViewBook.aspx?eid=713"
+  },
+  {
+    "id": "mango_doc02",
+    "crop": "xoài Cát Hòa Lộc",
+    "title": "Quy trình kỹ thuật xử lý ra hoa trái vụ cho cây xoài ở Nam Bộ",
+    "publisher": "Viện Cây ăn quả miền Nam",
+    "format": "pdf",
+    "url": "https://sofri.org.vn/vi/tin-tuc/san-pham-khoa-hoc-cong-nghe/quy-trinh-ky-thuat-xu-ly-ra-hoa-trai-vu-cho-cay-xoai-cho-cac-tinh-nam-bo-685.html?download=2&id=0",
+    "reference_url": "https://sofri.org.vn/vi/tin-tuc/san-pham-khoa-hoc-cong-nghe/quy-trinh-ky-thuat-xu-ly-ra-hoa-trai-vu-cho-cay-xoai-cho-cac-tinh-nam-bo-685.html"
+  },
+  {
+    "id": "mango_doc03",
+    "crop": "xoài Cát Hòa Lộc",
+    "title": "Hiện trạng sản xuất và kỹ thuật canh tác cây xoài Cát Hòa Lộc tại Cần Giờ",
+    "publisher": "Viện Khoa học Kỹ thuật Nông nghiệp miền Nam",
+    "format": "pdf",
+    "url": "https://iasvn.org/storage/uploads/files/danh-gia-hien-trang-san-xuat-va-ky-thuat-canh-tac-cay-xoai-cat-hoa-loc-tai-can-gio-thanh-pho-ho-60-file.pdf"
+  },
+  {
+    "id": "mango_doc04",
+    "crop": "xoài Cát Hòa Lộc",
+    "title": "Đánh giá khả năng ra hoa rải vụ trên cây xoài Cát Hòa Lộc tại Cái Bè",
+    "publisher": "Đại học Cần Thơ",
+    "format": "pdf",
+    "url": "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/download/1378/2441"
+  },
+  {
+    "id": "mango_doc05",
+    "crop": "xoài Cát Hòa Lộc",
+    "title": "Ứng dụng chitosan trong nghiên cứu bệnh thán thư xoài Cát Hòa Lộc",
+    "publisher": "Đại học Cần Thơ",
+    "format": "pdf",
+    "url": "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/download/2058/1761"
+  },
+  {
+    "id": "mango_doc06",
+    "crop": "xoài Cát Hòa Lộc",
+    "title": "Nghiên cứu biện pháp cắt tỉa thích hợp cho xoài Cát Hòa Lộc tại Phù Cát",
+    "publisher": "VAAS",
+    "format": "pdf",
+    "url": "https://tapchi.vaas.vn/sites/tapchi.vaas.vn/files/tapchi/2023-03/tc10-2022.pdf"
+  },
+  {
+    "id": "mango_doc07",
+    "crop": "xoài Cát Hòa Lộc",
+    "title": "Điều tra mô hình sản xuất xoài rải vụ theo hướng GAP tại Cao Lãnh",
+    "publisher": "Đại học Cần Thơ",
+    "format": "pdf",
+    "url": "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/download/580/3239"
+  },
+  {
+    "id": "mango_doc08",
+    "crop": "xoài Cát Hòa Lộc",
+    "title": "Giới thiệu giống xoài Cát Hòa Lộc",
+    "publisher": "SOFRI",
+    "format": "html",
+    "url": "https://sofri.org.vn/vi/xoai-cat-hoa-loc.html",
+    "article_xpath": "//*[@id='news-bodyhtml']"
+  },
+  {
+    "id": "mango_doc09",
+    "crop": "xoài Cát Hòa Lộc",
+    "title": "Xoài cát Hòa Lộc làm hồi sinh một vùng đất chết",
+    "publisher": "VAAS",
+    "format": "html",
+    "url": "https://tapchi.vaas.vn/vi/khoa-hoc/xoai-cat-hoa-loc-lam-hoi-sinh-mot-vung-dat-chet",
+    "article_xpath": "//article//div[contains(@class,'field-value') and contains(@class,'text-formatted')]"
+  },
+  {
+    "id": "mango_doc11",
+    "crop": "xoài Cát Hòa Lộc",
+    "title": "Xoài VietGAP",
+    "publisher": "Cổng Nông thôn mới Hà Tĩnh",
+    "format": "html",
+    "url": "https://nongthonmoi.hatinh.gov.vn/Quy-trinh-ky-thuat/Xoai-VietGAP-27369.html",
+    "article_xpath": "//*[@id='news-bodyhtml']"
+  },
+  {
+    "id": "mango_doc12",
+    "crop": "xoài Cát Hòa Lộc",
+    "title": "Tiền Giang: Xoài Cát Hòa Lộc trúng mùa, trúng giá",
+    "publisher": "Trung tâm Khuyến nông Quốc gia",
+    "format": "html",
+    "url": "https://khuyennongvn.gov.vn/thong-tin-thi-truong/tien-giang-xoai-cat-hoa-loc-trung-mua-trung-gia-5518.html",
+    "article_xpath": "//div[contains(concat(' ', normalize-space(@class), ' '), ' post-content ')]"
+  },
+  {
+    "id": "mango_doc13",
+    "crop": "xoài Cát Hòa Lộc",
+    "title": "Xác định thời điểm thu hoạch của trái xoài Cát Hòa Lộc tại Cái Bè",
+    "publisher": "Đại học Cần Thơ",
+    "format": "pdf",
+    "url": "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/download/1472/2347/2347"
+  }
+]

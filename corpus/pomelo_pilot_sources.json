@@ -1,0 +1,107 @@
+[
+  {
+    "id": "pomelo_doc02",
+    "crop": "bưởi da xanh",
+    "title": "Sổ tay kỹ thuật VietGAP cho nông dân trồng bưởi",
+    "publisher": "Sở Nông nghiệp và Môi trường Tuyên Quang (nơi đăng tải)",
+    "format": "pdf",
+    "url": "https://apictt.tuyenquang.gov.vn/uploads/attachments/2-so-tay-tofcay-buoivietgap.pdf",
+    "reference_url": "https://sonnmt.tuyenquang.gov.vn/vi/tin-bai/so-tay-huong-dan-ky-thuat-cho-nong-dan-ve-canh-tac-cay-buoi-theo-vietgap?id=86524&type=NEWS"
+  },
+  {
+    "id": "pomelo_doc03",
+    "crop": "bưởi da xanh",
+    "title": "Sổ tay canh tác cây bưởi thích ứng biến đổi khí hậu",
+    "publisher": "Sở Nông nghiệp và Môi trường Tuyên Quang (nơi đăng tải)",
+    "format": "pdf",
+    "url": "https://apictt.tuyenquang.gov.vn/uploads/attachments/bdkh-cay-buoi.pdf",
+    "reference_url": "https://sonnmt.tuyenquang.gov.vn/vi/tin-bai/so-tay-huong-dan-ky-thuat-canh-tac-cay-buoi-voi-thich-ung-bien-doi-khi-hau?id=85904&type=NEWS"
+  },
+  {
+    "id": "pomelo_doc04",
+    "crop": "bưởi da xanh",
+    "title": "Quy trình sản xuất cây bưởi áp dụng tại Đà Nẵng",
+    "publisher": "UBND Thành phố Đà Nẵng",
+    "format": "pdf",
+    "url": "https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf",
+    "reference_url": "https://cttdt.danangportal.gov.vn/documents/37638/164901/94.2025.QD.UBND.signed%20-1-.signed.signed.pdf#page=200"
+  },
+  {
+    "id": "pomelo_doc05",
+    "crop": "bưởi da xanh",
+    "title": "Hoàn thiện quy trình kỹ thuật canh tác bưởi da xanh theo VietGAP",
+    "publisher": "Sở Khoa học và Công nghệ Quảng Ngãi",
+    "format": "pdf",
+    "url": "https://skh.quangngai.gov.vn/upload/2006758/20250117/1_BC_tom_tat_Quang_Ngai-sau_nghiem_thu_co_so_40269.pdf"
+  },
+  {
+    "id": "pomelo_doc06",
+    "crop": "bưởi da xanh",
+    "title": "Phát thải khí nhà kính từ các vườn bưởi da xanh theo VietGAP và canh tác thông thường",
+    "publisher": "Đại học Cần Thơ",
+    "format": "pdf",
+    "url": "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/download/4952/4440"
+  },
+  {
+    "id": "pomelo_doc07",
+    "crop": "bưởi da xanh",
+    "title": "Nhận diện nấm mốc hiện diện trên vỏ bưởi da xanh và bưởi Năm Roi",
+    "publisher": "Đại học Cần Thơ",
+    "format": "pdf",
+    "url": "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/download/3912/3900/4028"
+  },
+  {
+    "id": "pomelo_doc09",
+    "crop": "bưởi da xanh",
+    "title": "Kinh nghiệm bón phân cho bưởi da xanh giai đoạn kinh doanh tại Bến Tre",
+    "publisher": "Trung tâm Khuyến nông Quốc gia",
+    "format": "html",
+    "url": "https://khuyennongvn.gov.vn/khoa-hoc-cong-nghe/khcn-trong-nuoc/kinh-nghiem-bon-phan-cho-buoi-da-xanh-giai-doan-kinh-doanh-tai-ben-tre-17702.html",
+    "article_xpath": "//div[contains(concat(' ', normalize-space(@class), ' '), ' post-content ')]"
+  },
+  {
+    "id": "pomelo_doc10",
+    "crop": "bưởi da xanh",
+    "title": "Chăm sóc cây bưởi da xanh trong và sau hạn, mặn",
+    "publisher": "Trung tâm Khuyến nông Quốc gia",
+    "format": "html",
+    "url": "https://khuyennongvn.gov.vn/khoa-hoc-cong-nghe/khcn-trong-nuoc/mot-so-luu-y-cham-soc-cay-buoi-da-xanh-trong-va-sau-han-man-19855.html",
+    "article_xpath": "//div[contains(concat(' ', normalize-space(@class), ' '), ' post-content ')]"
+  },
+  {
+    "id": "pomelo_doc11",
+    "crop": "bưởi da xanh",
+    "title": "Kỹ thuật bón phân cho cây bưởi da xanh",
+    "publisher": "Khuyến nông Đà Nẵng",
+    "format": "html",
+    "url": "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/1912/ky-thuat-bon-phan-cho-cay-buoi-da-xanh",
+    "article_xpath": "//*[contains(@id,'Main_lbl_ct_noidung')]"
+  },
+  {
+    "id": "pomelo_doc12",
+    "crop": "bưởi da xanh",
+    "title": "Kỹ thuật trồng bưởi da xanh",
+    "publisher": "Cổng thông tin Ninh Bình",
+    "format": "html",
+    "url": "https://gntt.ninhbinh.gov.vn/khuyen-lam/ky-thuat-trong-buoi-da-xanh-423.html",
+    "article_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' art-cont ')]"
+  },
+  {
+    "id": "pomelo_doc13",
+    "crop": "bưởi da xanh",
+    "title": "Kỹ thuật chăm sóc bưởi da xanh giai đoạn sau thu hoạch tại Bình Định",
+    "publisher": "Liên hiệp các hội Khoa học và Kỹ thuật Gia Lai",
+    "format": "html",
+    "url": "https://lienhiephoi.gialai.gov.vn/news/lien-hiep-hoi/ky-thuat-cham-soc-buoi-da-xanh-giai-doan-sau-thu-hoach-tai-binh-dinh-1089.html",
+    "article_xpath": "//*[@id='bodytext' or @id='news-bodyhtml']"
+  },
+  {
+    "id": "pomelo_doc14",
+    "crop": "bưởi da xanh",
+    "title": "Mô hình sản xuất bưởi da xanh thương phẩm VietGAP",
+    "publisher": "Sở Khoa học và Công nghệ Quảng Ngãi",
+    "format": "html",
+    "url": "https://skh.quangngai.gov.vn/danh-muc-cot-phai/tin-tuc/ky-thuat-va-ung-dung/san-xuat-buoi-da-xanh-thuong-pham-theo-tieu-chuan-vietgap.html",
+    "article_xpath": "//div[contains(@id,'chutichnews') and contains(@id,'_contentNews')]"
+  }
+]

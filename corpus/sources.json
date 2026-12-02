@@ -1,0 +1,203 @@
+[
+  {
+    "id": "durian_doc01",
+    "title": "Quy trình canh tác sầu riêng bền vững, bảo đảm an toàn thực phẩm",
+    "publisher": "Cục Trồng trọt và Bảo vệ thực vật",
+    "format": "pdf",
+    "url": "https://khuyennongtphcm.vn/wp-content/uploads/2025/07/30.6.2025-Quy-tr%C3%ACnh-s%E1%BA%A7u-ri%C3%AAng-Final-IN.pdf",
+    "reference_url": "https://www.ppd.gov.vn/tin-moi-nhat-289/quy-trinh-canh-tac-sau-rieng-ben-vung-bao-dam-an-toan-thuc-pham.html",
+    "focus_pdf_pages": [
+      1,
+      17
+    ]
+  },
+  {
+    "id": "durian_doc02",
+    "title": "Quy trình quản lý tổng hợp bệnh héo ngọn, chết cây và sinh vật gây hại tại Đắk Lắk",
+    "publisher": "Viện Bảo vệ thực vật",
+    "format": "pdf",
+    "url": "https://ppd.gov.vn/FileUpload/Documents/P.%20Ke%20hoach/TBKT/21.12.25_%20Quy%20tr%C3%ACnh%20QLSB%20sau%20rieng-revised%203.pdf",
+    "focus_pdf_pages": [
+      1,
+      7
+    ]
+  },
+  {
+    "id": "durian_doc03",
+    "title": "Quy trình kỹ thuật quản lý bệnh Phytophthora hại cây sầu riêng",
+    "publisher": "Cục Bảo vệ thực vật",
+    "format": "pdf",
+    "url": "https://ppri.org.vn/upfiles/file/so%202-2017-9.%20QUY%20TR%C3%8CNH%20K%E1%BB%B8%20THU%E1%BA%ACT.pdf",
+    "focus_pdf_pages": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "durian_doc04",
+    "title": "Sổ tay hướng dẫn kỹ thuật canh tác cây sầu riêng theo VietGAP",
+    "publisher": "Cục Trồng trọt và dự án ASEAN AgriTrade",
+    "format": "pdf",
+    "url": "https://www.daklakafiqad.gov.vn/Uploads/Content/2025/T4/huong%20dan%20ky%20thuat%20canh%20tac%20sau%20rieng.pdf",
+    "focus_pdf_pages": [
+      53,
+      69
+    ]
+  },
+  {
+    "id": "durian_doc05",
+    "title": "Sổ tay hướng dẫn kỹ thuật cho nông dân về canh tác cây sầu riêng theo tiêu chuẩn VietGAP",
+    "publisher": "WASI (nơi đăng tải)",
+    "format": "pdf",
+    "url": "https://wasi.org.vn/wp-content/uploads/2025/11/7.-So-tay-ToF_cay-sau-rieng_VietGAP.pdf",
+    "focus_pdf_pages": [
+      29,
+      53
+    ]
+  },
+  {
+    "id": "durian_doc06",
+    "title": "Sổ tay hướng dẫn kỹ thuật canh tác cây sầu riêng thích ứng với biến đổi khí hậu",
+    "publisher": "Chi cục Quản lý chất lượng nông lâm sản và thủy sản Đắk Lắk (nơi đăng tải)",
+    "format": "pdf",
+    "url": "https://www.daklakafiqad.gov.vn/Uploads/Content/2025/T4/huong%20dan%20ky%20thuat%20sau%20rieng%20thich%20ung%20voi%20bien%20doi%20khi%20hau.pdf",
+    "focus_pdf_pages": [
+      57,
+      77
+    ]
+  },
+  {
+    "id": "durian_doc07",
+    "title": "Phòng trừ tổng hợp sâu bệnh hại sầu riêng",
+    "publisher": "Trung tâm Khuyến nông Quốc gia",
+    "format": "pdf",
+    "url": "https://khuyennongvn.gov.vn/data/documents/0/2025/07/17/hangweb/6-to-roi-sau-rieng.pdf",
+    "focus_pdf_pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "durian_doc08",
+    "title": "Quy trình canh tác cây sầu riêng DONA (giai đoạn kinh doanh - cho trái)",
+    "publisher": "Chi cục Quản lý chất lượng nông lâm sản và thủy sản Đắk Lắk",
+    "format": "html",
+    "url": "https://www.daklakafiqad.gov.vn/quy-trinh-canh-tac-cay-sau-rieng-dona-giai-doan-kinh-doanh-cho-trai-693.html",
+    "article_xpath": "//div[contains(concat(' ', normalize-space(@class), ' '), ' article-content ')]"
+  },
+  {
+    "id": "durian_doc09",
+    "title": "Hiện tượng rụng quả non ở sầu riêng – nguyên nhân và biện pháp khắc phục",
+    "publisher": "Trung tâm Khuyến nông Quốc gia",
+    "format": "html",
+    "url": "https://khuyennongvn.gov.vn/khoa-hoc-cong-nghe/khcn-trong-nuoc/hien-tuong-rung-qua-non-o-sau-rieng--nguyen-nhan-va-bien-phap-khac-phuc-18851.html",
+    "article_xpath": "//div[contains(concat(' ', normalize-space(@class), ' '), ' post-content ')]"
+  },
+  {
+    "id": "durian_doc10",
+    "title": "Kinh nghiệm chăm sóc cây sầu riêng sau mưa bão tại Lâm Đồng",
+    "publisher": "Trung tâm Khuyến nông Quốc gia",
+    "format": "html",
+    "url": "https://khuyennongvn.gov.vn/khoa-hoc-cong-nghe/khcn-trong-nuoc/kinh-nghiem-cham-soc-cay-sau-rieng-sau-mua-bao-tai-lam-dong-19088.html",
+    "article_xpath": "//div[contains(concat(' ', normalize-space(@class), ' '), ' post-content ')]"
+  },
+  {
+    "id": "durian_doc11",
+    "title": "Hướng dẫn khắc phục nhanh sau ngập úng cho vườn sầu riêng",
+    "publisher": "Trung tâm Khuyến nông Quốc gia",
+    "format": "html",
+    "url": "https://khuyennongvn.gov.vn/khoa-hoc-cong-nghe/khcn-trong-nuoc/huong-dan-khac-phuc-nhanh-sau-ngap-ung-cho-vuon-sau-rieng-31681.html",
+    "article_xpath": "//div[contains(concat(' ', normalize-space(@class), ' '), ' post-content ')]"
+  },
+  {
+    "id": "durian_doc12",
+    "title": "Hỏi đáp về vàng lá, rụng lá và chết cây sầu riêng đang nuôi trái",
+    "publisher": "Trung tâm Khuyến nông Lâm Đồng",
+    "format": "html",
+    "url": "https://khuyennong.lamdong.gov.vn/News/tu-van-hoi-dap/2026/06/2249.aspx",
+    "article_xpath": "//div[contains(concat(' ', normalize-space(@class), ' '), ' art-body-text ')]"
+  },
+  {
+    "id": "durian_doc13",
+    "title": "Kỹ thuật chăm sóc sầu riêng thời kỳ sau thu hoạch",
+    "publisher": "Cổng thông tin tỉnh Vĩnh Long",
+    "format": "pdf",
+    "url": "https://vinhlong.gov.vn/Portals/1038/14%20%281%29.pdf",
+    "focus_pdf_pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "durian_doc14",
+    "title": "Nghiên cứu phòng trừ tổng hợp sâu bệnh hại trên cây sầu riêng tại Khánh Sơn, Khánh Hòa",
+    "publisher": "Tạp chí Khoa học và Công nghệ Nông nghiệp Việt Nam",
+    "format": "pdf",
+    "url": "https://tapchi.vaas.vn/sites/tapchi.vaas.vn/files/tapchi/2021-09/TC12_4.pdf",
+    "focus_pdf_pages": [
+      1,
+      5
+    ],
+    "focus_after_heading": "Nghiên cứu phòng trừ tổng hợp sâu bệnh hại"
+  },
+  {
+    "id": "durian_doc15",
+    "title": "Nghiên cứu một số đặc điểm sinh học và gây hại của sâu đục thân hại cây sầu riêng",
+    "publisher": "Tạp chí Khoa học và Công nghệ Nông nghiệp Việt Nam",
+    "format": "pdf",
+    "url": "https://tapchi.vaas.vn/sites/tapchi.vaas.vn/files/tapchi/2021-08/TC15-2021.pdf",
+    "focus_pdf_pages": [
+      1,
+      6
+    ],
+    "focus_after_heading": "Nghiên cứu một số đặc điểm sinh học và gây hại",
+    "focus_before_heading": "Tài liệu tham khảo"
+  },
+  {
+    "id": "durian_doc16",
+    "title": "Hiện trạng sử dụng thuốc bảo vệ thực vật và hiệu quả kinh tế của mô hình canh tác sầu riêng tại Cù Lao Dài",
+    "publisher": "Tạp chí Khoa học Trường Đại học Cần Thơ",
+    "format": "pdf",
+    "url": "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/download/4130/4039",
+    "focus_pdf_pages": [
+      1,
+      10
+    ],
+    "focus_before_heading": "Tài liệu tham khảo"
+  },
+  {
+    "id": "durian_doc17",
+    "title": "Bản tin Cây ăn quả số 3/2022 – quản lý bệnh xì mủ thân sầu riêng",
+    "publisher": "Viện Cây ăn quả miền Nam",
+    "format": "pdf",
+    "url": "https://sofri.org.vn/vi/tin-tuc/tin-ve-vien/ban-tin-cay-an-qua-so-3-thang-5-6-2022-716.html?download=2&id=0",
+    "focus_pdf_pages": [
+      7,
+      7
+    ]
+  },
+  {
+    "id": "durian_doc18",
+    "title": "Đẩy mạnh quản lý dịch hại tổng hợp trên cây sầu riêng",
+    "publisher": "Viện Cây ăn quả miền Nam",
+    "format": "html",
+    "url": "https://sofri.org.vn/vi/day-manh-quan-ly-dich-hai-tong-hop-tren-cay-sau-rieng.html",
+    "article_xpath": "//*[@id='news-bodyhtml']"
+  },
+  {
+    "id": "durian_doc19",
+    "title": "Nghiên cứu tổng hợp phòng trừ bệnh héo ngọn, chết cây và sâu bệnh chính tại Tây Nguyên",
+    "publisher": "Cổng thông tin VISTA",
+    "format": "html",
+    "url": "https://www.vista.gov.vn/vi/news/ket-qua-nghien-cuu-trien-khai/nghien-cuu-giai-phap-khoa-hoc-va-cong-nghe-tong-hop-phong-tru-benh-heo-ngon-chet-cay-va-mot-so-sau-benh-chinh-hai-sau-rieng-tai-dak-lak-va-mot-so-tinh-vung-tay-nguyen-11080.html",
+    "article_xpath": "//article//*[@id='example']"
+  },
+  {
+    "id": "durian_doc20",
+    "title": "Nghiên cứu khả năng gây hại của Phytophthora trên cây sầu riêng và tuyển chọn thuốc trừ nấm hiệu quả",
+    "publisher": "Đại học Cần Thơ (trang tóm tắt)",
+    "format": "html",
+    "url": "https://sj.ctu.edu.vn/ql/docgia/tapchitrongnuoc-2024/baibao-89282.html",
+    "article_xpath": "//td[contains(@class,'baibao-89282')]//div[contains(@class,'tomtat')]"
+  }
+]

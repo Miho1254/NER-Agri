@@ -1,0 +1,135 @@
+[
+  {
+    "id": "pomelo_doc02",
+    "group": "handbook",
+    "page_ranges": [
+      [
+        12,
+        16
+      ],
+      [
+        19,
+        54
+      ]
+    ],
+    "excluded_blocks": [
+      254,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      264,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      281
+    ],
+    "scope_note": "Giữ đoạn giống da xanh và kỹ thuật chung của sổ tay có bao gồm giống này. Bỏ mô tả riêng giống khác, biểu mẫu."
+  },
+  {
+    "id": "pomelo_doc03",
+    "group": "guide",
+    "page_ranges": [
+      [
+        35,
+        35
+      ],
+      [
+        58,
+        63
+      ]
+    ],
+    "scope_note": "Giữ đoạn bao quả có nêu da xanh và phụ lục sâu bệnh chung của cây bưởi. Bỏ quy trình riêng cho các giống miền Bắc."
+  },
+  {
+    "id": "pomelo_doc04",
+    "group": "guide",
+    "page_ranges": [
+      [
+        200,
+        210
+      ]
+    ],
+    "scope_note": "Chương cây bưởi của quyết định địa phương có liệt kê bưởi da xanh."
+  },
+  {
+    "id": "pomelo_doc05",
+    "group": "research",
+    "block_ranges": [
+      [
+        130,
+        155
+      ],
+      [
+        242,
+        246
+      ],
+      [
+        377,
+        377
+      ]
+    ],
+    "scope_note": "Giới hạn ở các khối về bưởi da xanh trong báo cáo nghiên cứu nhiều cây trồng."
+  },
+  {
+    "id": "pomelo_doc06",
+    "group": "research",
+    "page_ranges": [
+      [
+        1,
+        8
+      ]
+    ],
+    "stops_at": "Tài liệu tham khảo",
+    "excluded_blocks": [
+      87
+    ]
+  },
+  {
+    "id": "pomelo_doc07",
+    "group": "research",
+    "page_ranges": [
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        9
+      ]
+    ],
+    "stops_at": "Tài liệu tham khảo",
+    "scope_note": "Giữ tóm tắt và kết quả, bỏ phần phương pháp phòng thí nghiệm."
+  },
+  {
+    "id": "pomelo_doc09",
+    "group": "short_article"
+  },
+  {
+    "id": "pomelo_doc10",
+    "group": "short_article"
+  },
+  {
+    "id": "pomelo_doc11",
+    "group": "short_article"
+  },
+  {
+    "id": "pomelo_doc12",
+    "group": "short_article"
+  },
+  {
+    "id": "pomelo_doc13",
+    "group": "short_article"
+  },
+  {
+    "id": "pomelo_doc14",
+    "group": "short_article"
+  }
+]

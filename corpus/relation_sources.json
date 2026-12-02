@@ -1,0 +1,137 @@
+[
+  {
+    "id": "durian_doc21",
+    "title": "Chế phẩm sinh học Bio-VAAS.1 kiểm soát bệnh trên cây sầu riêng",
+    "publisher": "Tạp chí Viện Khoa học Nông nghiệp Việt Nam",
+    "format": "html",
+    "url": "https://tapchi.vaas.vn/vi/khoa-hoc/che-pham-sinh-hoc-kiem-soat-hieu-qua-benh-tren-cay-sau-rieng",
+    "article_xpath": "//article//div[contains(@class,'field-value') and contains(@class,'text-formatted')]"
+  },
+  {
+    "id": "durian_doc22",
+    "title": "Nghiệm thu đề tài chế phẩm Nano-sinh học phòng trừ Phytophthora trên sầu riêng và bơ",
+    "publisher": "Viện Bảo vệ thực vật",
+    "format": "html",
+    "url": "https://ppri.org.vn/nghiem-thu-cap-co-so-de-tai-nghien-cuu-ung-dung-che-pham--nano-sinh-hoc-trong-phong-tru-benh-hai-do-nam-phytophthora--tren-cay-sau-rieng-bo-tai-tinh-dak-lak-c40a787.html",
+    "article_xpath": "//div[contains(concat(' ',normalize-space(@class),' '),' content_news ')]"
+  },
+  {
+    "id": "durian_doc23",
+    "title": "Biện pháp phòng trừ sâu bệnh trong thời gian tới",
+    "publisher": "Cổng thông tin xã Đức Cơ, Gia Lai",
+    "format": "html",
+    "url": "https://ducco.gialai.gov.vn/tin-tuc/thong-tin-dich-benh/bien-phap-phong-tru-sau-benh-trong-thoi-gian-toi.html",
+    "article_xpath": "//article//div[contains(concat(' ',normalize-space(@class),' '),' article-content ')]"
+  },
+  {
+    "id": "durian_doc24",
+    "title": "Tổng quan tác nhân gây thối rễ và thối thân trên sầu riêng và biện pháp quản lý",
+    "publisher": "Tạp chí Khoa học Nông nghiệp Việt Nam",
+    "url": "https://vie.vjas.vn/index.php/vjasvn/article/download/1874/1834/2052",
+    "format": "pdf",
+    "focus_pdf_pages": [
+      1,
+      13
+    ]
+  },
+  {
+    "id": "durian_doc25",
+    "title": "Kỷ yếu công nghệ sinh học: hiệu lực Bio-VAAS.1 trên cây sầu riêng",
+    "publisher": "Đại học Huế",
+    "url": "https://huib.hueuni.edu.vn/wp-content/uploads/2024/09/1.-BAO-CAO-TOM-TAT-HN-CNSH-2024-IN-19.9.2024-FULL-chinh.pdf",
+    "format": "pdf",
+    "focus_pdf_pages": [
+      207,
+      207
+    ]
+  },
+  {
+    "id": "durian_doc26",
+    "title": "Hướng dẫn quản lý bệnh sầu riêng và cây có múi tại Quảng Nam",
+    "publisher": "Khuyến nông Đà Nẵng",
+    "url": "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/1064/huong-dan-quan-ly-mot-so-benh-hai-tren-cay-sau-rieng-va-cay-co-mui-tren-dia-ban-tinh-quang-nam",
+    "format": "html",
+    "article_xpath": "//*[contains(@id,'Main_lbl_ct_noidung')]"
+  },
+  {
+    "id": "durian_doc27",
+    "title": "Kỹ thuật trồng và chăm sóc cây sầu riêng (tiếp theo)",
+    "publisher": "Khuyến nông Đà Nẵng",
+    "url": "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/3/nid/1521/ky-thuat-trong-va-cham-soc-cay-sau-rieng-tiep-theo",
+    "format": "html",
+    "article_xpath": "//*[contains(@id,'Main_lbl_ct_noidung')]"
+  },
+  {
+    "id": "durian_doc28",
+    "title": "Hướng dẫn kỹ thuật canh tác, phòng trừ dịch hại trên cây sầu riêng",
+    "publisher": "CropLife Việt Nam (nguồn kỹ thuật bổ sung)",
+    "url": "https://croplifevietnam.org/wp-content/uploads/2023/09/CLV_HD-KY-THUAT-CANH-TAC_PHONG-TRU-DICH-HAI_SAU-RIENG_final.pdf",
+    "format": "pdf",
+    "focus_pdf_pages": [
+      19,
+      31
+    ]
+  },
+  {
+    "id": "durian_doc29",
+    "title": "Báo cáo sinh vật gây hại cây trồng 7 ngày",
+    "publisher": "Cổng thông tin Gia Lai",
+    "url": "https://iabang.gialai.gov.vn/upload/105670/20251002/BC_sau_benh_7_ngay_qua_31635.pdf",
+    "format": "pdf",
+    "focus_pdf_pages": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "durian_doc30",
+    "title": "Dự báo tình hình sinh vật gây hại số 16",
+    "publisher": "Cổng thông tin Quảng Ngãi",
+    "url": "https://iachim.quangngai.gov.vn/upload/2007057/20260518/DB16-31-5-2026_9b99d.pdf",
+    "format": "pdf",
+    "focus_pdf_pages": [
+      6,
+      9
+    ]
+  },
+  {
+    "id": "durian_doc31",
+    "title": "Kỹ thuật canh tác và quản lý dịch hại tổng hợp trên cây sầu riêng",
+    "publisher": "HESDI",
+    "url": "https://hesdi.vn/ky-thuat-canh-tac-va-quan-ly-dich-hai-tong-hop-ipm-tren-cay-sau-rieng/",
+    "format": "html",
+    "article_xpath": "//article//div[contains(@class,'entry-content')]"
+  },
+  {
+    "id": "durian_doc32",
+    "title": "Phòng trừ sâu bệnh trên sầu riêng đúng cách, hiệu quả, an toàn",
+    "publisher": "Báo Nông nghiệp và Môi trường",
+    "url": "https://nongnghiepmoitruong.vn/phong-tru-sau-benh-tren-sau-rieng-dung-cach-hieu-qua-an-toan-d363874.html",
+    "format": "html",
+    "article_xpath": "//*[@id='views_sys_n']/div[contains(concat(' ',normalize-space(@class),' '),' content ')]"
+  },
+  {
+    "id": "durian_doc33",
+    "title": "Phòng và trị bệnh thường gặp trên cây sầu riêng trong mùa mưa",
+    "publisher": "Báo Nông nghiệp và Môi trường",
+    "url": "https://nongnghiepmoitruong.vn/phong-va-tri-benh-nguy-hiem-thuong-gap-tren-sau-rieng-mua-mua-d387674.html",
+    "format": "html",
+    "article_xpath": "//*[@id='views_sys_n']/div[contains(concat(' ',normalize-space(@class),' '),' content ')]"
+  },
+  {
+    "id": "durian_doc34",
+    "title": "Tác động của các chủng nấm đối kháng Trichoderma nội địa trong việc phòng trị bệnh trên sầu riêng tại Cần Thơ và Bến Tre",
+    "publisher": "Tạp chí Khoa học Trường Đại học Cần Thơ",
+    "url": "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/download/448/3371/3371",
+    "format": "pdf",
+    "focus_before_heading": "Tài liệu tham khảo"
+  },
+  {
+    "id": "durian_doc35",
+    "title": "Một số sản phẩm nghiên cứu từ nấm Trichoderma của Đại học Cần Thơ",
+    "publisher": "Tạp chí Khoa học Trường Đại học Cần Thơ",
+    "url": "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/download/891/2928",
+    "format": "pdf",
+    "focus_before_heading": "Tài liệu tham khảo"
+  }
+]
