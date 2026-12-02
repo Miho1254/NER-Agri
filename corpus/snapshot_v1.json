@@ -1,0 +1,23 @@
+{
+  "id": "raw-v1",
+  "local_data_dir": "data/corpus-30k-work/batch-47",
+  "snapshot_date": "2026-12-03",
+  "raw_rows": 28507,
+  "source_records": 637,
+  "rows_by_crop": {
+    "bưởi da xanh": 11596,
+    "sầu riêng": 7235,
+    "xoài Cát Hòa Lộc": 9676
+  },
+  "files": {
+    "raw_sentences.jsonl": "ea78b86710f07cca16fe278007693edd4714104864ee7d3ef6bc3ccbbc40d5e0",
+    "sources.jsonl": "30d852a8a7b4da43a045005d94fdeebb2867b3225e216da4c348d232cf5f7e28",
+    "report.json": "44d0179f02805a00e21682a9e234a06384cc56be0a9b52f36c70b8f0517278c2",
+    "lexicon_coverage.json": "fe3e850e751111474dd1ec04a2b38bd0441ea769998200cad5c76bb4614cc9b0"
+  },
+  "lexicon": {
+    "path": "corpus/coverage_lexicon.json",
+    "sha256": "da0858fd3dbe402d05218db3e7aa146f68a5cbd55a595cd2feb58ae4fc8930bd"
+  },
+  "pilot_seed": "ner-pilot-v1"
+}

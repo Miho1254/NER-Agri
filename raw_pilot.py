@@ -252,7 +252,7 @@ def measure(pilot, scope, refine=False):
                     duplicates.append({"id": row["id"], "matches": original, "reason": reason})
                     rejected[reason] += 1
                 else:
-                    row["crop"] = source.get("crop", metadata["crop"])
+                    row["crop"] = source["crop"] if "crop" in source else metadata["crop"]
                     if block.get("method", "").startswith("ocr"):
                         row["extraction"] = block["method"]
                     if metadata.get("archive_member"):

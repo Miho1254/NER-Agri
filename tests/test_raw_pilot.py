@@ -30,6 +30,13 @@ class WrappedPdfTest(unittest.TestCase):
 
 
 class RefinementTest(unittest.TestCase):
+    def test_keeps_compact_strain_identifiers_in_sentences(self):
+        text = "Chủng Tr.X2 và Tr.X3 cho kết quả tốt.Theo dõi thêm trong nhà lưới."
+        self.assertEqual(list(split_units(text, refine_boundaries=True)), [
+            ("Chủng Tr.X2 và Tr.X3 cho kết quả tốt.", "sentence"),
+            ("Theo dõi thêm trong nhà lưới.", "sentence"),
+        ])
+
     def test_keeps_author_citation_and_splits_after_vitamin(self):
         text = "Theo Tran et al. (2020), quả có vitamin C. Kết quả này lặp lại."
         self.assertEqual(list(split_units(text, refine_boundaries=True)), [

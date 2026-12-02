@@ -250,6 +250,9 @@ def split_units(text, *, allow_lowercase_after_period=False, refine_boundaries=F
         if punctuation == ".":
             if refine_boundaries and re.search(r"\bet\s+al$", before, re.IGNORECASE):
                 continue
+            if (refine_boundaries and re.search(r"\b[A-Za-z]{1,3}$", before)
+                    and re.match(r"[A-Z]{1,3}\d+\b", text[match.end():])):
+                continue
             if ABBREVIATION.search(before) and not (unit_boundary or refined_boundary):
                 continue
         if (not allow_lowercase_after_period and after and punctuation.startswith(".")
