@@ -1,0 +1,908 @@
+{
+  "target": 30000,
+  "exported": 28507,
+  "unique_documents": 637,
+  "baseline_sha256": "4ae088b3529f8f4e24dd53184d36122236d251288b14a4a574dc54f3c1acd06a",
+  "baseline_exported": 28414,
+  "baseline_estimated_clean": 23673,
+  "added": 93,
+  "audit_seed": "raw-30k-47",
+  "crops": {
+    "sầu riêng": {
+      "exported": 7235,
+      "new": {
+        "candidates": 18,
+        "removed": {
+          "corpus_exact_duplicate": 30,
+          "manual_drop": 7
+        },
+        "by_document": [
+          {
+            "block_file": "blocks_b47_reflow.jsonl",
+            "block_ranges": [
+              [
+                10570,
+                10679
+              ]
+            ],
+            "id": "mango_massx_ba4e53eb3009",
+            "crop": "sầu riêng",
+            "excluded_blocks": [
+              10590,
+              10604,
+              10631,
+              10638,
+              10649,
+              10659,
+              10665,
+              10679
+            ],
+            "title": "Giáo trình Bệnh cây chuyên khoa phần 2",
+            "sentences": 44,
+            "rejected": {
+              "short_long_or_fragment": 10,
+              "no_sentence_boundary": 8,
+              "language_or_label": 1
+            }
+          },
+          {
+            "block_file": "blocks_b47_bullets.jsonl",
+            "block_ranges": [
+              [
+                12043,
+                12043
+              ]
+            ],
+            "id": "durian_massx_3a0f802fd171",
+            "crop": "sầu riêng",
+            "title": "Kỹ thuật trồng và chăm sóc cây Sầu Riêng (Phần 1)",
+            "sentences": 2,
+            "rejected": {
+              "short_long_or_fragment": 1
+            }
+          },
+          {
+            "block_file": "blocks_b47_bullets.jsonl",
+            "block_ranges": [
+              [
+                12166,
+                12166
+              ],
+              [
+                12184,
+                12184
+              ]
+            ],
+            "id": "durian_massx_3e2c28af989f_docx",
+            "crop": "sầu riêng",
+            "title": "Dự thảo quy trình kỹ thuật trồng, chăm sóc cây sầu riêng trên địa bàn tỉnh Lâm Đồng",
+            "sentences": 2,
+            "rejected": {}
+          }
+        ],
+        "exported": 11,
+        "audit_passed": 11,
+        "audit_checked": 18,
+        "estimated_clean": 11
+      },
+      "estimated_clean": 6196,
+      "audit_strata": [
+        {
+          "candidates": 269,
+          "audit_passed": 19,
+          "audit_checked": 24
+        },
+        {
+          "candidates": 78,
+          "audit_passed": 29,
+          "audit_checked": 30
+        },
+        {
+          "candidates": 544,
+          "audit_passed": 19,
+          "audit_checked": 22
+        },
+        {
+          "candidates": 343,
+          "audit_passed": 23,
+          "audit_checked": 27
+        },
+        {
+          "candidates": 104,
+          "audit_passed": 22,
+          "audit_checked": 24
+        },
+        {
+          "candidates": 66,
+          "audit_passed": 24,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 88,
+          "audit_passed": 8,
+          "audit_checked": 12
+        },
+        {
+          "candidates": 54,
+          "audit_passed": 10,
+          "audit_checked": 12
+        },
+        {
+          "candidates": 40,
+          "audit_passed": 9,
+          "audit_checked": 12
+        },
+        {
+          "candidates": 57,
+          "audit_passed": 12,
+          "audit_checked": 16
+        },
+        {
+          "candidates": 61,
+          "audit_passed": 16,
+          "audit_checked": 16
+        },
+        {
+          "candidates": 37,
+          "audit_passed": 19,
+          "audit_checked": 19
+        },
+        {
+          "candidates": 7,
+          "audit_passed": 7,
+          "audit_checked": 7
+        },
+        {
+          "candidates": 12,
+          "audit_passed": 12,
+          "audit_checked": 12
+        },
+        {
+          "candidates": 88,
+          "audit_passed": 18,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 106,
+          "audit_passed": 18,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 770,
+          "audit_passed": 24,
+          "audit_checked": 35
+        },
+        {
+          "candidates": 39,
+          "audit_passed": 15,
+          "audit_checked": 20
+        },
+        {
+          "candidates": 33,
+          "audit_passed": 20,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 182,
+          "audit_passed": 20,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 53,
+          "audit_passed": 20,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 26,
+          "audit_passed": 18,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 23,
+          "audit_passed": 9,
+          "audit_checked": 23
+        },
+        {
+          "candidates": 18,
+          "audit_passed": 13,
+          "audit_checked": 18
+        },
+        {
+          "candidates": 41,
+          "audit_passed": 33,
+          "audit_checked": 41
+        },
+        {
+          "candidates": 61,
+          "audit_passed": 34,
+          "audit_checked": 61
+        },
+        {
+          "candidates": 26,
+          "audit_passed": 12,
+          "audit_checked": 26
+        },
+        {
+          "candidates": 58,
+          "audit_passed": 39,
+          "audit_checked": 58
+        },
+        {
+          "candidates": 16,
+          "audit_passed": 9,
+          "audit_checked": 16
+        },
+        {
+          "candidates": 26,
+          "audit_passed": 17,
+          "audit_checked": 26
+        },
+        {
+          "candidates": 97,
+          "audit_passed": 58,
+          "audit_checked": 97
+        },
+        {
+          "candidates": 55,
+          "audit_passed": 25,
+          "audit_checked": 55
+        },
+        {
+          "candidates": 18,
+          "audit_passed": 11,
+          "audit_checked": 18
+        }
+      ]
+    },
+    "xoài Cát Hòa Lộc": {
+      "exported": 9676,
+      "new": {
+        "candidates": 49,
+        "removed": {
+          "corpus_exact_duplicate": 3,
+          "manual_drop": 19
+        },
+        "by_document": [
+          {
+            "block_ranges": [
+              [
+                4,
+                33
+              ],
+              [
+                36,
+                50
+              ],
+              [
+                52,
+                58
+              ]
+            ],
+            "id": "mango_massx_3f71d2ca38fa",
+            "crop": "xoài Cát Hòa Lộc",
+            "excluded_blocks": [
+              3,
+              54,
+              57
+            ],
+            "title": "Biện pháp xử lý xoài ra hoa đồng loạt, đậu nhiều quả bằng hóa chất",
+            "sentences": 52,
+            "rejected": {
+              "nonprose_blocks": 14,
+              "no_sentence_boundary": 7,
+              "short_long_or_fragment": 1
+            }
+          }
+        ],
+        "exported": 30,
+        "audit_passed": 30,
+        "audit_checked": 49,
+        "estimated_clean": 30
+      },
+      "estimated_clean": 8049,
+      "audit_strata": [
+        {
+          "candidates": 822,
+          "audit_passed": 56,
+          "audit_checked": 65
+        },
+        {
+          "candidates": 442,
+          "audit_passed": 49,
+          "audit_checked": 55
+        },
+        {
+          "candidates": 184,
+          "audit_passed": 20,
+          "audit_checked": 24
+        },
+        {
+          "candidates": 916,
+          "audit_passed": 25,
+          "audit_checked": 30
+        },
+        {
+          "candidates": 6,
+          "audit_passed": 6,
+          "audit_checked": 6
+        },
+        {
+          "candidates": 341,
+          "audit_passed": 20,
+          "audit_checked": 27
+        },
+        {
+          "candidates": 456,
+          "audit_passed": 21,
+          "audit_checked": 24
+        },
+        {
+          "candidates": 136,
+          "audit_passed": 21,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 44,
+          "audit_passed": 12,
+          "audit_checked": 12
+        },
+        {
+          "candidates": 105,
+          "audit_passed": 10,
+          "audit_checked": 12
+        },
+        {
+          "candidates": 242,
+          "audit_passed": 11,
+          "audit_checked": 12
+        },
+        {
+          "candidates": 63,
+          "audit_passed": 14,
+          "audit_checked": 16
+        },
+        {
+          "candidates": 30,
+          "audit_passed": 10,
+          "audit_checked": 16
+        },
+        {
+          "candidates": 42,
+          "audit_passed": 11,
+          "audit_checked": 19
+        },
+        {
+          "candidates": 132,
+          "audit_passed": 12,
+          "audit_checked": 16
+        },
+        {
+          "candidates": 8,
+          "audit_passed": 8,
+          "audit_checked": 8
+        },
+        {
+          "candidates": 447,
+          "audit_passed": 16,
+          "audit_checked": 18
+        },
+        {
+          "candidates": 83,
+          "audit_passed": 12,
+          "audit_checked": 20
+        },
+        {
+          "candidates": 281,
+          "audit_passed": 21,
+          "audit_checked": 22
+        },
+        {
+          "candidates": 54,
+          "audit_passed": 16,
+          "audit_checked": 20
+        },
+        {
+          "candidates": 281,
+          "audit_passed": 21,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 138,
+          "audit_passed": 20,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 39,
+          "audit_passed": 17,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 25,
+          "audit_passed": 21,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 33,
+          "audit_passed": 18,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 16,
+          "audit_passed": 8,
+          "audit_checked": 16
+        },
+        {
+          "candidates": 39,
+          "audit_passed": 22,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 48,
+          "audit_passed": 26,
+          "audit_checked": 35
+        },
+        {
+          "candidates": 36,
+          "audit_passed": 15,
+          "audit_checked": 20
+        },
+        {
+          "candidates": 20,
+          "audit_passed": 14,
+          "audit_checked": 20
+        },
+        {
+          "candidates": 80,
+          "audit_passed": 18,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 90,
+          "audit_passed": 18,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 37,
+          "audit_passed": 14,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 79,
+          "audit_passed": 18,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 34,
+          "audit_passed": 18,
+          "audit_checked": 30
+        },
+        {
+          "candidates": 22,
+          "audit_passed": 11,
+          "audit_checked": 22
+        },
+        {
+          "candidates": 12,
+          "audit_passed": 5,
+          "audit_checked": 12
+        },
+        {
+          "candidates": 38,
+          "audit_passed": 13,
+          "audit_checked": 38
+        },
+        {
+          "candidates": 8,
+          "audit_passed": 3,
+          "audit_checked": 8
+        },
+        {
+          "candidates": 36,
+          "audit_passed": 10,
+          "audit_checked": 36
+        },
+        {
+          "candidates": 14,
+          "audit_passed": 9,
+          "audit_checked": 14
+        },
+        {
+          "candidates": 20,
+          "audit_passed": 14,
+          "audit_checked": 20
+        },
+        {
+          "candidates": 133,
+          "audit_passed": 64,
+          "audit_checked": 133
+        },
+        {
+          "candidates": 182,
+          "audit_passed": 127,
+          "audit_checked": 182
+        },
+        {
+          "candidates": 64,
+          "audit_passed": 50,
+          "audit_checked": 64
+        },
+        {
+          "candidates": 23,
+          "audit_passed": 15,
+          "audit_checked": 23
+        },
+        {
+          "candidates": 40,
+          "audit_passed": 19,
+          "audit_checked": 40
+        },
+        {
+          "candidates": 49,
+          "audit_passed": 30,
+          "audit_checked": 49
+        }
+      ]
+    },
+    "bưởi da xanh": {
+      "exported": 11596,
+      "new": {
+        "candidates": 83,
+        "removed": {
+          "corpus_near_duplicate": 3,
+          "corpus_exact_duplicate": 55,
+          "manual_drop": 31
+        },
+        "by_document": [
+          {
+            "block_file": "blocks_b47_reflow.jsonl",
+            "block_ranges": [
+              [
+                10378,
+                10557
+              ]
+            ],
+            "id": "mango_massx_ba4e53eb3009",
+            "crop": "bưởi da xanh",
+            "excluded_blocks": [
+              10405,
+              10525,
+              10528,
+              10534,
+              10536,
+              10550,
+              10558
+            ],
+            "title": "Giáo trình Bệnh cây chuyên khoa phần 2",
+            "sentences": 60,
+            "rejected": {
+              "no_sentence_boundary": 11,
+              "short_long_or_fragment": 14
+            }
+          },
+          {
+            "block_file": "blocks_b47_reflow.jsonl",
+            "block_ranges": [
+              [
+                10140,
+                10196
+              ]
+            ],
+            "id": "pomelo_massx_6eaf04ff18a4",
+            "crop": "bưởi da xanh",
+            "title": "Cải tạo đất – trồng bưởi trên vùng đất chuyển đổi",
+            "sentences": 75,
+            "rejected": {
+              "no_sentence_boundary": 4,
+              "numeric_or_nonprose": 3,
+              "language_or_label": 3
+            }
+          },
+          {
+            "block_file": "blocks_b47_bullets.jsonl",
+            "block_ranges": [
+              [
+                12159,
+                12159
+              ]
+            ],
+            "id": "pomelo_doc400",
+            "crop": "bưởi da xanh",
+            "title": "KỸ THUẬT TRỒNG VÀ CHĂM SÓC BƯỞI DA XANH",
+            "sentences": 1,
+            "rejected": {}
+          },
+          {
+            "block_file": "blocks_b47_bullets.jsonl",
+            "block_ranges": [
+              [
+                12061,
+                12061
+              ]
+            ],
+            "id": "pomelo_mass048",
+            "crop": "bưởi da xanh",
+            "title": "Kỹ thuật chăm sóc cây bưởi thời kỳ phát triển quả non (bài 3)",
+            "sentences": 1,
+            "rejected": {}
+          },
+          {
+            "block_file": "blocks_b47_bullets.jsonl",
+            "block_ranges": [
+              [
+                12216,
+                12216
+              ],
+              [
+                12217,
+                12217
+              ],
+              [
+                12291,
+                12291
+              ],
+              [
+                12301,
+                12301
+              ]
+            ],
+            "id": "pomelo_massx_b18c0b70ee97",
+            "crop": "bưởi da xanh",
+            "title": "Cây bưởi – Đặc điểm Kỹ thuật trồng và Chăm sóc cây bưởi",
+            "sentences": 4,
+            "rejected": {}
+          }
+        ],
+        "exported": 52,
+        "audit_passed": 52,
+        "audit_checked": 83,
+        "estimated_clean": 52
+      },
+      "estimated_clean": 9521,
+      "audit_strata": [
+        {
+          "candidates": 826,
+          "audit_passed": 54,
+          "audit_checked": 65
+        },
+        {
+          "candidates": 350,
+          "audit_passed": 47,
+          "audit_checked": 55
+        },
+        {
+          "candidates": 949,
+          "audit_passed": 17,
+          "audit_checked": 24
+        },
+        {
+          "candidates": 290,
+          "audit_passed": 28,
+          "audit_checked": 30
+        },
+        {
+          "candidates": 396,
+          "audit_passed": 16,
+          "audit_checked": 22
+        },
+        {
+          "candidates": 517,
+          "audit_passed": 25,
+          "audit_checked": 27
+        },
+        {
+          "candidates": 167,
+          "audit_passed": 23,
+          "audit_checked": 24
+        },
+        {
+          "candidates": 395,
+          "audit_passed": 21,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 58,
+          "audit_passed": 10,
+          "audit_checked": 12
+        },
+        {
+          "candidates": 193,
+          "audit_passed": 12,
+          "audit_checked": 12
+        },
+        {
+          "candidates": 88,
+          "audit_passed": 11,
+          "audit_checked": 12
+        },
+        {
+          "candidates": 226,
+          "audit_passed": 12,
+          "audit_checked": 16
+        },
+        {
+          "candidates": 50,
+          "audit_passed": 16,
+          "audit_checked": 16
+        },
+        {
+          "candidates": 523,
+          "audit_passed": 14,
+          "audit_checked": 19
+        },
+        {
+          "candidates": 195,
+          "audit_passed": 13,
+          "audit_checked": 16
+        },
+        {
+          "candidates": 117,
+          "audit_passed": 13,
+          "audit_checked": 16
+        },
+        {
+          "candidates": 109,
+          "audit_passed": 11,
+          "audit_checked": 18
+        },
+        {
+          "candidates": 540,
+          "audit_passed": 18,
+          "audit_checked": 20
+        },
+        {
+          "candidates": 29,
+          "audit_passed": 18,
+          "audit_checked": 22
+        },
+        {
+          "candidates": 68,
+          "audit_passed": 20,
+          "audit_checked": 20
+        },
+        {
+          "candidates": 171,
+          "audit_passed": 24,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 170,
+          "audit_passed": 21,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 84,
+          "audit_passed": 22,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 141,
+          "audit_passed": 16,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 111,
+          "audit_passed": 20,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 44,
+          "audit_passed": 22,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 70,
+          "audit_passed": 19,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 40,
+          "audit_passed": 28,
+          "audit_checked": 35
+        },
+        {
+          "candidates": 8,
+          "audit_passed": 4,
+          "audit_checked": 8
+        },
+        {
+          "candidates": 124,
+          "audit_passed": 16,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 1,
+          "audit_passed": 1,
+          "audit_checked": 1
+        },
+        {
+          "candidates": 37,
+          "audit_passed": 10,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 45,
+          "audit_passed": 19,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 4,
+          "audit_passed": 3,
+          "audit_checked": 4
+        },
+        {
+          "candidates": 142,
+          "audit_passed": 19,
+          "audit_checked": 30
+        },
+        {
+          "candidates": 25,
+          "audit_passed": 16,
+          "audit_checked": 25
+        },
+        {
+          "candidates": 30,
+          "audit_passed": 17,
+          "audit_checked": 30
+        },
+        {
+          "candidates": 41,
+          "audit_passed": 27,
+          "audit_checked": 41
+        },
+        {
+          "candidates": 55,
+          "audit_passed": 40,
+          "audit_checked": 55
+        },
+        {
+          "candidates": 127,
+          "audit_passed": 65,
+          "audit_checked": 127
+        },
+        {
+          "candidates": 66,
+          "audit_passed": 49,
+          "audit_checked": 66
+        },
+        {
+          "candidates": 107,
+          "audit_passed": 36,
+          "audit_checked": 107
+        },
+        {
+          "candidates": 93,
+          "audit_passed": 42,
+          "audit_checked": 93
+        },
+        {
+          "candidates": 75,
+          "audit_passed": 49,
+          "audit_checked": 75
+        },
+        {
+          "candidates": 132,
+          "audit_passed": 61,
+          "audit_checked": 132
+        },
+        {
+          "candidates": 323,
+          "audit_passed": 224,
+          "audit_checked": 323
+        },
+        {
+          "candidates": 21,
+          "audit_passed": 16,
+          "audit_checked": 21
+        },
+        {
+          "candidates": 83,
+          "audit_passed": 52,
+          "audit_checked": 83
+        }
+      ]
+    }
+  },
+  "estimated_clean": 23766,
+  "audit_variance": 160824.25433581002,
+  "approx_lower_95": 23106
+}

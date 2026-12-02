@@ -1,6 +1,6 @@
 {
   "id": "raw-v1",
-  "local_data_dir": "data/corpus-30k-work/batch-47",
+  "local_data_dir": "dataset/raw-v1",
   "snapshot_date": "2026-12-03",
   "raw_rows": 28507,
   "source_records": 637,

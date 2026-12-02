@@ -45,7 +45,7 @@ Tỷ lệ có hit là **37,40%** và tỷ lệ có hit THUỐC là **2,84%**. C�
 
 ### Dữ liệu công khai và quyền phát hành
 
-`raw-v1` lưu cục bộ trong `data/corpus-30k-work/batch-47/`. Trong 413 mục nguồn bổ sung có hồ sơ quyền phát hành, 3 mục ghi CC BY-NC 4.0, 140 mục có thông báo bản quyền và 270 mục chưa xác minh quyền phát hành lại. 224 mục nguồn ban đầu chưa có hồ sơ theo cùng cấu trúc. Repo cung cấp 353 câu theo CC BY 3.0 và danh mục nguồn của mốc 13.063 câu. [Dữ liệu công khai và ghi công](dataset/README.md)
+`raw-v1` nằm trong [`dataset/raw-v1/`](dataset/raw-v1/), gồm văn bản JSONL, hồ sơ nguồn và các báo cáo chất lượng. Trong 413 mục nguồn bổ sung có hồ sơ quyền phát hành, 3 mục ghi CC BY-NC 4.0, 140 mục có thông báo bản quyền và 270 mục chưa xác minh quyền phát hành lại. 224 mục nguồn ban đầu chưa có hồ sơ theo cùng cấu trúc. Thông tin CC BY 3.0 áp dụng cho tập OpenStax 353 câu. [Danh mục dữ liệu và ghi công](dataset/README.md)
 
 ## Tiến độ thực nghiệm
 
@@ -70,13 +70,13 @@ python3 -m venv .venv
   --output data/openstax-lexicon-coverage.json
 ```
 
-Nếu có bản `raw-v1` nội bộ, đặt bốn tệp theo manifest vào `data/corpus-30k-work/batch-47/` hoặc dùng `--data-dir` để trỏ đến bản sao. Có thể xuất lại mẫu, kiểm nhãn và tính độ phủ bằng các lệnh sau.
+Các lệnh sau dùng bản `raw-v1` trong repo để xuất lại mẫu, kiểm nhãn và tính độ phủ. Dùng `--data-dir` với `ner_pilot.py` để trỏ đến bản sao khác.
 
 ```sh
 .venv/bin/python ner_pilot.py --sample-out data/ner-pilot-v1/sample.jsonl
 .venv/bin/python ner_pilot.py --reviews corpus/ner_pilot_v1.jsonl
 .venv/bin/python measure_lexicon_coverage.py \
-  data/corpus-30k-work/batch-47/raw_sentences.jsonl \
+  dataset/raw-v1/raw_sentences.jsonl \
   --output data/raw-v1-lexicon-recheck.json
 ```
 

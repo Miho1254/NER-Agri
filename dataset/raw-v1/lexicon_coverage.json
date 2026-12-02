@@ -1,0 +1,95 @@
+{
+  "dataset_sha256": "ea78b86710f07cca16fe278007693edd4714104864ee7d3ef6bc3ccbbc40d5e0",
+  "lexicon_sha256": "da0858fd3dbe402d05218db3e7aa146f68a5cbd55a595cd2feb58ae4fc8930bd",
+  "definition": "Tỷ lệ câu có ít nhất một từ khóa khớp nguyên cụm, không phân biệt hoa thường.",
+  "groups": {
+    "total": {
+      "sentences": 28507,
+      "hits": {
+        "any": 10661,
+        "CROP": 7890,
+        "PEST": 3247,
+        "DRUG": 811,
+        "all": 78
+      },
+      "percent": {
+        "any": 37.4,
+        "CROP": 27.68,
+        "PEST": 11.39,
+        "DRUG": 2.84,
+        "all": 0.27
+      },
+      "matched_terms_count": {
+        "CROP": 22,
+        "PEST": 101,
+        "DRUG": 84
+      }
+    },
+    "sầu riêng": {
+      "sentences": 7235,
+      "hits": {
+        "any": 2891,
+        "CROP": 2037,
+        "PEST": 1098,
+        "DRUG": 317,
+        "all": 42
+      },
+      "percent": {
+        "any": 39.96,
+        "CROP": 28.15,
+        "PEST": 15.18,
+        "DRUG": 4.38,
+        "all": 0.58
+      },
+      "matched_terms_count": {
+        "CROP": 15,
+        "PEST": 81,
+        "DRUG": 76
+      }
+    },
+    "xoài Cát Hòa Lộc": {
+      "sentences": 9676,
+      "hits": {
+        "any": 3755,
+        "CROP": 3138,
+        "PEST": 814,
+        "DRUG": 210,
+        "all": 29
+      },
+      "percent": {
+        "any": 38.81,
+        "CROP": 32.43,
+        "PEST": 8.41,
+        "DRUG": 2.17,
+        "all": 0.3
+      },
+      "matched_terms_count": {
+        "CROP": 11,
+        "PEST": 53,
+        "DRUG": 50
+      }
+    },
+    "bưởi da xanh": {
+      "sentences": 11596,
+      "hits": {
+        "any": 4015,
+        "CROP": 2715,
+        "PEST": 1335,
+        "DRUG": 284,
+        "all": 7
+      },
+      "percent": {
+        "any": 34.62,
+        "CROP": 23.41,
+        "PEST": 11.51,
+        "DRUG": 2.45,
+        "all": 0.06
+      },
+      "matched_terms_count": {
+        "CROP": 9,
+        "PEST": 77,
+        "DRUG": 57
+      }
+    }
+  }
+}
